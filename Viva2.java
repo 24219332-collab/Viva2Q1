@@ -43,7 +43,7 @@ public class Viva2 {
 
                     if (available[i] < 0 || available[i] > 20) {
                         validLockers = false;
-                    }   // must between 0 and 200
+                    }   
 
                 } else {
                     input.next();
