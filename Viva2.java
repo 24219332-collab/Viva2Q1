@@ -37,9 +37,9 @@ public class Viva2 {
 
             for (int i = 0; i < 3; i++) {
 
-                if (input.hasNextInt()) {        //check whether the next input is integer
+                if (input.hasNextInt()) {        
 
-                    available[i] = input.nextInt();        //read the next integer entered by the user
+                    available[i] = input.nextInt();        
 
                     if (available[i] < 0 || available[i] > 20) {
                         validLockers = false;
@@ -47,7 +47,7 @@ public class Viva2 {
 
                 } else {
                     input.next();
-                    validLockers = false;    //if user input like abc, return false
+                    validLockers = false;    
                 }
             }
 
@@ -65,18 +65,18 @@ public class Viva2 {
         int numParcels = readValidInt(input, 1, 20);
 
 
-        String[] results = new String[numParcels];     //if user enters 3 parcel, it will create array with 3 parcel
+        String[] results = new String[numParcels];     
 
 
         for (int p = 0; p < numParcels; p++) {
 
-            int[] parcel = new int[3];    //store 3 dimension of current parcel
+            int[] parcel = new int[3];    
 
             boolean validDimensions;
 
             do {
                 System.out.print(
-                    "Parcel " + (p + 1) + " dimensions: "     //p+1 cuz loop start at 1 but user expected parcel numbering start at 1
+                    "Parcel " + (p + 1) + " dimensions: "     
                 );
 
                 validDimensions = true;
@@ -155,7 +155,7 @@ public class Viva2 {
 
             for (int j = i + 1; j < dimensions.length; j++) {
 
-                if (dimensions[i] > dimensions[j]) {
+                if (dimensions[i] > dimensions[j]) {      
 
                     int temp = dimensions[i];
 
@@ -168,9 +168,9 @@ public class Viva2 {
     }
 
 
-    public static boolean canFit(int[] parcel, int[] locker) {
+    public static boolean canFit(int[] parcel, int[] locker) {   
 
-        return parcel[0] <= locker[0]
+        return parcel[0] <= locker[0]    
             && parcel[1] <= locker[1]
             && parcel[2] <= locker[2];
     }
